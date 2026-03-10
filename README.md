@@ -1,37 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CoPilot Car Dealership Landing Page
 
-## Getting Started
+A high-converting dealership landing page built with Next.js, Tailwind CSS, and shadcn-style reusable UI components.
 
-First, run the development server:
+## Stack
+
+- Next.js (App Router)
+- React + TypeScript
+- Tailwind CSS v4
+- shadcn-style UI primitives (`Button`, `Card`, `Input`, `Badge`)
+- Framer Motion (section reveals, list transitions, mobile filter drawer)
+
+## Features
+
+- Sticky nav with responsive mobile behavior
+- Hero with search and conversion-focused CTAs
+- Live inventory filters (make, fuel, body, max price, min year)
+- Animated vehicle grid with result-count updates
+- Trust badges and testimonials
+- How-it-works section
+- Dynamic finance calculator (code-split)
+- Multi-step lead form with inline validation
+- Accessibility-friendly labels, live regions, and reduced motion support
+
+## Local Setup
+
+Use Node.js 20+:
 
 ```bash
+nvm use 20
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Quality Checks
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run lint
+npm run build
+```
 
-## Learn More
+## Handoff Docs
 
-To learn more about Next.js, take a look at the following resources:
+See `docs/copilot-landing-handoff.md` for:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# car-LP
+- UI architecture and component inventory
+- Motion system guidance
+- Performance and accessibility checklist
+- Analytics and A/B test plan
+- Mermaid user-flow diagram
+- Delivery timeline
